@@ -1,49 +1,103 @@
 # EduTrack Data Audit - Analysis Report
 
-## Q1 — Enrollments in 'Intro to Python'
+## Q1 - Inscripciones en 'Intro to Python'
 
-Result:
+Resultado: 5 inscripciones (consulta ejecutada antes de eliminar las cuentas de prueba)
 
-## Q2 — Potential dropouts (completion below 10)
+- Emily Watson, emily.watson@student.edutrack.com: 85
+- Klaus Weber, klaus.weber@student.edutrack.com: 92
+- Marco Rossi, marco.rossi@student.edutrack.com: 88
+- James Miller, james.miller@test.com: 30
+- Priya Sharma, priya.sharma@student.edutrack.com: 55
 
-Result:
+## Q2 - Posibles abandonos (completion_percentage menor a 10)
 
-## Q3 — Enrollments with NULL instructor
+Resultado: 4 inscripciones
 
-Result:
+- id 5: Lucia Fernandes, Web Design Basics
+- id 6: Lucia Fernandes, Digital Marketing 101
+- id 10: Yuki Nakamura, UI/UX Fundamentals
+- id 11: Pierre Dubois, UI/UX Fundamentals
 
-## Q4 — Top 5 not passed
+## Q3 - Inscripciones con instructor NULL
 
-Result:
+Resultado: 2 inscripciones (conteo previo al UPDATE de Q7)
 
-## Q5 — Enrollments from 2024-07-01
+- id 10: Yuki Nakamura, UI/UX Fundamentals
+- id 11: Pierre Dubois, UI/UX Fundamentals
 
-Result:
+## Q4 - Top 5 con mayor completado que no han aprobado
 
-## Q6 — Missing enrollment added
+Resultado:
 
-Result:
+1. Emily Watson, Web Design Basics: 60
+2. Priya Sharma, Intro to Python: 55
+3. Yuki Nakamura, Data Analysis with SQL: 45
+4. Emily Watson, Advanced Python: 40
+5. James Miller, Intro to Python: 30 (cuenta de prueba, eliminada en Q8)
 
-## Q7 — Instructor set to Pending assignment
+## Q5 - Inscripciones desde 2024-07-01
 
-Result:
+Resultado: 9 inscripciones, ordenadas de la mas reciente a la mas antigua
 
-## Q8 — Test accounts removed
+- id 17: Emily Watson, Advanced Python, 2025-03-05
+- id 16: Pierre Dubois, Data Analysis with SQL, 2025-02-20
+- id 15: Priya Sharma, Intro to Python, 2025-01-10
+- id 12: Priya Sharma, Digital Marketing 101, 2024-12-01
+- id 11: Pierre Dubois, UI/UX Fundamentals, 2024-11-05
+- id 10: Yuki Nakamura, UI/UX Fundamentals, 2024-10-11
+- id 9: Yuki Nakamura, Data Analysis with SQL, 2024-09-03
+- id 8: Marco Rossi, Intro to Python, 2024-08-09
+- id 6: Lucia Fernandes, Digital Marketing 101, 2024-07-01
 
-Result:
+## Q6 - Inscripcion faltante agregada
 
-## Q9 — Enrollments by category
+Resultado: 1 fila insertada (id 18: Lucia Fernandes, Advanced Python, Programming, 2025-04-01, completado 0, no aprobado, 69.99, instructor Carlos Vega)
 
-Result:
+## Q7 - Instructor asignado a Pending assignment
 
-## Q10 — Average completion by course
+Resultado: 2 filas actualizadas (ids 10 y 11)
 
-Result:
+## Q8 - Cuentas de prueba eliminadas
 
-## Q11 — Courses with more than 3 enrollments
+Resultado: 2 filas eliminadas
 
-Result:
+- id 13: James Miller, james.miller@test.com
+- id 14: Alex Chen, alex.chen@test.com
 
-## Q12 — Revenue by category
+La tabla queda con 16 inscripciones.
 
-Result:
+## Q9 - Inscripciones por categoria
+
+Resultado:
+
+- Programming: 7
+- Design: 4
+- Data: 3
+- Marketing: 2
+
+## Q10 - Promedio de completado por curso (de menor a mayor)
+
+Resultado:
+
+- UI/UX Fundamentals: 0
+- Web Design Basics: 32.5
+- Digital Marketing 101: 36.5
+- Advanced Python: 45
+- Data Analysis with SQL: 47.67
+- Intro to Python: 80
+
+## Q11 - Cursos con mas de 3 inscripciones
+
+Resultado:
+
+- Intro to Python: 4
+
+## Q12 - Ingresos totales por categoria (de mayor a menor)
+
+Resultado:
+
+- Programming: 409.93
+- Data: 179.97
+- Design: 169.96
+- Marketing: 59.98
